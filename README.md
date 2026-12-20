@@ -7,7 +7,6 @@ and Intelligent Systems.
 ## About Me
 - Computer Engineering student
 - Interested in Data Science & Machine Learning
-- Working with Python and SQL
 - Experience with C++ and Qt
 - Exploring Operating Systems and Virtualization
 
@@ -18,7 +17,7 @@ and Intelligent Systems.
 - Systems Engineering
 
 ## Technologies & Tools
-Python | C++ | SQL |
+Python | C++ |
 NumPy | Pandas | Scikit-learn| Docker | VMware ESXi
 
 ## Featured Projects
