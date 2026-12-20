@@ -19,8 +19,7 @@ and Intelligent Systems.
 
 ## Technologies & Tools
 Python | C++ | SQL |
-NumPy | Pandas | Scikit-learn
-Linux | Docker | VMware ESXi
+NumPy | Pandas | Scikit-learn| Docker | VMware ESXi
 
 ## Featured Projects
 
