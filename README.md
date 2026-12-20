@@ -18,7 +18,7 @@ and Intelligent Systems.
 - Systems Engineering
 
 ## Technologies & Tools
-Python | C++ | SQL | Git
+Python | C++ | SQL |
 NumPy | Pandas | Scikit-learn
 Linux | Docker | VMware ESXi
 
